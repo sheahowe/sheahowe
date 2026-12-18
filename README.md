@@ -4,8 +4,6 @@
     <img src="./assets/profile-banner-light.png" alt="Shuaihao Ren — C++ / 后端 / 数据库 · 写代码，也写日子" width="100%">
   </picture>
 
-  **C++ / 后端 / 数据库 · 偶尔写点前端**
-
   [M2002 的博客](https://sheahowe.github.io/) · [RSS](https://sheahowe.github.io/rss.xml) · [RPC](https://github.com/sheahowe/RPC)
 </div>
 
